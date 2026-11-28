@@ -27,7 +27,7 @@ I'm constantly learning, building, and experimenting with new ideas. My goal is 
 
 2nd Year Computer Science Student
 
-Currently learning Machine Learning & AI/ML
+Currently learning GenAI & AI AGENTS
 
 Working with C++, Python & AI/ML
 
