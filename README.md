@@ -26,8 +26,11 @@ I'm constantly learning, building, and experimenting with new ideas. My goal is 
 <div align="center">
 
 🎓 2nd Year Computer Science Student
+
 🧠 Currently learning Machine Learning & AI/ML
+
 💻 Working with C++, Python & MERN Stack
+
 📊 Interested in Backend Development & Quant Finance
 
 </div>
