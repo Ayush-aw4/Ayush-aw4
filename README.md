@@ -16,7 +16,10 @@ Welcome to Ayush's GitHub
 <tr>
 <td width="70%" valign="top">
 
-Hello There! I'm Ayush Awchar, a 2nd-year Computer Science student. I'm currently focused on learning Machine Learning and strengthening my software development skills through hands-on projects. I enjoy exploring how technology can be used to solve real-world problems, especially in AI/ML, backend development, and Quant Finance.
+I'm a Computer Science Engineering student passionate about building software, solving challenging problems, and exploring emerging technologies. My interests lie in Artificial Intelligence, Machine Learnin, and Software Engineering.
+
+Currently learning, experimenting, and building projects while continuously improving my problem-solving and engineering skills.
+
 
 I'm constantly learning, building, and experimenting with new ideas. My goal is to grow into a strong engineer while combining software development with AI/ML and Quant Finance.
 
