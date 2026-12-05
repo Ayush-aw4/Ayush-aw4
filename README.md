@@ -16,7 +16,7 @@ Welcome to Ayush's GitHub
 <tr>
 <td width="70%" valign="top">
 
-I'm a Computer Science Engineering student passionate about building software, solving challenging problems, and exploring emerging technologies. My interests lie in Artificial Intelligence, Machine Learnin, and Software Engineering.
+I'm a Computer Science Engineering student passionate about building software, solving challenging problems, and exploring emerging technologies. My interests lie in Artificial Intelligence, Machine Learning, and Software Engineering.
 
 Currently learning, experimenting, and building projects while continuously improving my problem-solving and engineering skills.
 
